@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+pydantic
+yfinance
+python-dateutil
+aiohttp
+psycopg2-binary
+python-dotenv
+prometheus-client
+pytest
+httpx
